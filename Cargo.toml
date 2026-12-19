@@ -1,0 +1,9 @@
+[package]
+name = "term-pixel"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ctrlc = "3.5.4"
+image = "0.25.10"
+terminal_size = "0.4.4"
